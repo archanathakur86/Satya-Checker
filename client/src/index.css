@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global tweaks without @apply to avoid toolchain warnings */
+html { scroll-behavior: smooth; }
+body { background-color: #f8fafc; color: #0f172a; }
+a { transition: color .15s ease; }
